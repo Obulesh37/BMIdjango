@@ -1,1 +1,1 @@
-# BMIdjango
+# Django-projects
